@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Review Form | WDD 131</title>
+    <meta name="description"
+        content="Submit a product review including overall rating, installation date, and useful features.">
+    <meta name="author" content="Emmanuel Sendegeya">
+
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Product Review</h1>
+    </header>
+
+    <main>
+        <form method="get" action="review.html" class="review-form">
+            <div class="form-group">
+                <label for="productName">Product Name <span class="required">*</span></label>
+                <select id="productName" name="productName" required>
+                    <option value="" disabled selected>Select a Product ...</option>
+                </select>
+            </div>
+
+            <fieldset class="form-group rating-fieldset">
+                <legend>Overall Rating <span class="required">*</span></legend>
+                <div class="star-rating">
+                    <div class="star-item">
+                        <label for="rate1">&star;</label>
+                        <input type="radio" id="rate1" name="rating" value="1" required>
+                    </div>
+                    <div class="star-item">
+                        <label for="rate2">&star;&star;</label>
+                        <input type="radio" id="rate2" name="rating" value="2" required>
+                    </div>
+                    <div class="star-item">
+                        <label for="rate3">&star;&star;&star;</label>
+                        <input type="radio" id="rate3" name="rating" value="3" required>
+                    </div>
+                    <div class="star-item">
+                        <label for="rate4">&star;&star;&star;&star;</label>
+                        <input type="radio" id="rate4" name="rating" value="4" required>
+                    </div>
+                    <div class="star-item">
+                        <label for="rate5">&star;&star;&star;&star;&star;</label>
+                        <input type="radio" id="rate5" name="rating" value="5" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <div class="form-group">
+                <label for="installDate">Date of Installation <span class="required">*</span></label>
+                <input type="date" id="installDate" name="installDate" required>
+            </div>
+
+            <fieldset class="form-group checkbox-fieldset">
+                <legend>Which features did you find useful in the product? <span class="hint">(Check all that
+                        apply)</span></legend>
+                <label class="checkbox-label" for="featDurability">
+                    <input type="checkbox" id="featDurability" name="features" value="Durability">
+                    Durability
+                </label>
+                <label class="checkbox-label" for="featEase">
+                    <input type="checkbox" id="featEase" name="features" value="Ease of Use">
+                    Ease of Use
+                </label>
+                <label class="checkbox-label" for="featPerformance">
+                    <input type="checkbox" id="featPerformance" name="features" value="Performance">
+                    Performance
+                </label>
+                <label class="checkbox-label" for="featDesign">
+                    <input type="checkbox" id="featDesign" name="features" value="Design">
+                    Design
+                </label>
+            </fieldset>
+
+            <div class="form-group">
+                <label for="writtenReview">Written Review <span class="optional">(Optional)</span></label>
+                <textarea id="writtenReview" name="writtenReview" rows="4"
+                    placeholder="Share your experience with this product..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="userName">Your Name <span class="optional">(Optional)</span></label>
+                <input type="text" id="userName" name="userName" placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Post Review" class="submit-btn">
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> &#127802; Emmanuel Sendegeya &#127802;<br>Bujumbura, Burundi</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>

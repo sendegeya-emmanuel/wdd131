@@ -1,0 +1,457 @@
+:root {
+    --primary: #0b5ed7;
+    --primary-dark: #084298;
+    --accent: #10b981;
+    --bg-page: #f1f5f9;
+    --bg-card: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --border-soft: #e2e8f0;
+    --radius-lg: 16px;
+    --radius-md: 10px;
+    --shadow-card: 0 20px 40px -15px rgba(15, 23, 42, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+/* HEADER */
+.site-header {
+    background: linear-gradient(135deg, #063970 0%, #0b5ed7 100%);
+    border-bottom: 4px solid var(--accent);
+    color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0.9rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.brand-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.site-logo {
+    border-radius: 10px;
+    background: #ffffff;
+    padding: 3px;
+}
+
+.brand-title {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.2rem;
+    letter-spacing: -0.02em;
+}
+
+.brand-sub {
+    display: block;
+    font-size: 0.8rem;
+    opacity: 0.9;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.main-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.45rem 0.9rem;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.main-nav a:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.main-nav a.active {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+
+/* HERO SECTION */
+.page-hero {
+    text-align: center;
+    max-width: 720px;
+    margin: 2rem auto 1.25rem;
+    padding: 0 1.25rem;
+}
+
+.hero-pill {
+    display: inline-block;
+    background: #dbeafe;
+    color: var(--primary-dark);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    margin-bottom: 0.75rem;
+}
+
+.page-hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.85rem;
+    color: var(--text-main);
+    margin-bottom: 0.5rem;
+}
+
+.page-hero p {
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+/* CONTAINER & TABS */
+.form-container {
+    max-width: 740px;
+    margin: 0 auto 3rem;
+    padding: 0 1.25rem;
+}
+
+.service-switcher {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    background: #e2e8f0;
+    padding: 0.45rem;
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+}
+
+.tab-btn {
+    border: none;
+    background: transparent;
+    padding: 0.85rem 1rem;
+    border-radius: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.tab-btn.active {
+    background: var(--primary);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(11, 94, 215, 0.25);
+}
+
+/* FORM CARD */
+.telemed-form {
+    background: var(--bg-card);
+    border-top: 5px solid var(--primary);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    box-shadow: var(--shadow-card);
+}
+
+.form-header {
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-soft);
+    padding-bottom: 1rem;
+}
+
+.form-header h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.35rem;
+    color: var(--primary-dark);
+    margin-bottom: 0.35rem;
+}
+
+.form-subtitle {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+}
+
+.form-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.field-block {
+    margin-bottom: 1.15rem;
+}
+
+label,
+legend {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 0.4rem;
+    color: var(--text-main);
+}
+
+.req {
+    color: #dc2626;
+}
+
+input[type="text"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.78rem 0.95rem;
+    border: 1.5px solid #cbd5e1;
+    border-radius: var(--radius-md);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.95rem;
+    color: var(--text-main);
+    background: #f8fafc;
+    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(11, 94, 215, 0.15);
+}
+
+/* LOCATION BOX */
+.location-box {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-radius: 12px;
+    padding: 1.15rem 1.15rem 0.2rem;
+    margin-bottom: 1.25rem;
+}
+
+.location-box h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    color: #0369a1;
+    margin-bottom: 0.85rem;
+}
+
+/* RADIO GROUP */
+.radio-group {
+    border: 1.5px solid var(--border-soft);
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 400;
+    margin-bottom: 0.55rem;
+    cursor: pointer;
+}
+
+.radio-option:last-child {
+    margin-bottom: 0;
+}
+
+/* BUTTONS */
+.btn-primary {
+    width: 100%;
+    background: linear-gradient(135deg, #0b5ed7 0%, #084298 100%);
+    color: #ffffff;
+    border: none;
+    padding: 0.95rem 1.5rem;
+    border-radius: var(--radius-md);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.15s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(11, 94, 215, 0.3);
+}
+
+.btn-secondary {
+    background: #f1f5f9;
+    color: var(--text-main);
+    border: 1.5px solid #cbd5e1;
+    padding: 0.9rem 1.25rem;
+    border-radius: var(--radius-md);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.btn-secondary:hover {
+    background: #e2e8f0;
+}
+
+/* BYU-STYLE SUPPORT TICKET CARD */
+.hidden {
+    display: none !important;
+}
+
+.ticket-card {
+    background: #ffffff;
+    border-top: 6px solid var(--accent);
+    border-radius: var(--radius-lg);
+    padding: 2.25rem;
+    box-shadow: var(--shadow-card);
+    animation: slideUp 0.35s ease-out;
+}
+
+.ticket-top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.85rem;
+    border-bottom: 1px solid var(--border-soft);
+}
+
+.ticket-badge {
+    background: #dcfce7;
+    color: #166534;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.82rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+}
+
+.ticket-timestamp {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.ticket-greeting {
+    font-size: 1.05rem;
+    margin-bottom: 0.75rem;
+}
+
+.ticket-intro {
+    color: var(--text-muted);
+    margin-bottom: 1.25rem;
+}
+
+.ticket-details-box {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-left: 4px solid var(--primary);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.ticket-details-box p {
+    margin: 0.55rem 0;
+    font-size: 0.98rem;
+}
+
+.tkt-code {
+    font-family: monospace;
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--primary-dark);
+    background: #dbeafe;
+    padding: 0.15rem 0.55rem;
+    border-radius: 5px;
+}
+
+.status-received {
+    display: inline-block;
+    background: #16a34a;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.82rem;
+    padding: 0.15rem 0.65rem;
+    border-radius: 5px;
+}
+
+.ticket-signoff {
+    line-height: 1.65;
+    margin-bottom: 1.5rem;
+}
+
+.ticket-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.85rem;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: var(--text-muted);
+    font-size: 0.88rem;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 640px) {
+
+    .form-grid-2,
+    .service-switcher,
+    .ticket-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .telemed-form,
+    .ticket-card {
+        padding: 1.35rem;
+    }
+}
+
+@media print {
+
+    .site-header,
+    .page-hero,
+    .ticket-actions,
+    .site-footer {
+        display: none !important;
+    }
+
+    .ticket-card {
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+}

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request a Doctor or Medicine | TeleMed Burundi</title>
+    <meta name="description"
+        content="Book a medical consultation or locate emergency medicine across pharmacies in Burundi using your local landmark.">
+    <meta name="author" content="Ir. Emmanuel Sendegeya">
+
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link
+        href="https://googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/appointments.js" defer></script>
+</head>
+
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand-link">
+                <img src="images/telemed-logo.webp" alt="TeleMed Burundi Logo" width="46" height="46" class="site-logo">
+                <div>
+                    <span class="brand-title">TeleMed Burundi</span>
+                    <span class="brand-sub">Healthcare &amp; Medicines Near You</span>
+                </div>
+            </a>
+            <nav aria-label="Main Navigation" class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="pharmacy.html">Pharmacies</a>
+                <a href="appointments.html" class="active">Appointments</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <span class="hero-pill">🇧🇮 24/7 Digital Health Access</span>
+            <h1>Fast Medical Care &amp; Emergency Medicine Finder</h1>
+            <p>Submit your request below to receive an instant Support Ticket and get connected to verified doctors or
+                nearby pharmacies.</p>
+        </section>
+
+        <section class="form-container">
+            <!-- SERVICE SWITCHER TABS -->
+            <div id="serviceTabs" class="service-switcher" role="tablist" aria-label="Select Service">
+                <button type="button" id="btnTabDoctor" class="tab-btn active" role="tab" aria-selected="true">
+                    🩺 Request a Doctor
+                </button>
+                <button type="button" id="btnTabPharmacy" class="tab-btn" role="tab" aria-selected="false">
+                    💊 Find Medicine / Pharmacy
+                </button>
+            </div>
+
+            <!-- ==========================================
+                 FORM 1: REQUEST A DOCTOR (CONSULTATION)
+            =========================================== -->
+            <form id="doctorForm" class="telemed-form">
+                <div class="form-header">
+                    <h2>🩺 Doctor Consultation Request</h2>
+                    <p class="form-subtitle">Complete your details below so a licensed physician can assist you at a
+                        clinic, remotely, or at home.</p>
+                </div>
+
+                <div class="form-grid-2">
+                    <div class="field-block">
+                        <label for="docTitle">Title</label>
+                        <select id="docTitle" name="title">
+                            <option value="Mr.">Mr.</option>
+                            <option value="Mrs.">Mrs.</option>
+                            <option value="Ms.">Ms.</option>
+                            <option value="Dr.">Dr.</option>
+                        </select>
+                    </div>
+
+                    <div class="field-block">
+                        <label for="docFullName">Full Name <span class="req">*</span></label>
+                        <input type="text" id="docFullName" name="fullName" placeholder="e.g., Jean Ndayishimiye"
+                            required>
+                    </div>
+                </div>
+
+                <div class="field-block">
+                    <label for="docPhone">Phone Number (WhatsApp / Call) <span class="req">*</span></label>
+                    <input type="tel" id="docPhone" name="phone" placeholder="+257 79 000 000" required>
+                </div>
+
+                <div class="location-box">
+                    <h3>📍 Your Location &amp; Landmark</h3>
+                    <div class="form-grid-2">
+                        <div class="field-block">
+                            <label for="docProvince">Province / Commune <span class="req">*</span></label>
+                            <select id="docProvince" name="province" required>
+                                <option value="">-- Select Province / City --</option>
+                                <option value="Bujumbura Mairie - Mukaza">Bujumbura Mairie - Mukaza (Rohero, Nyakabiga,
+                                    Bwiza)</option>
+                                <option value="Bujumbura Mairie - Ntahangwa">Bujumbura Mairie - Ntahangwa (Kamenge,
+                                    Ngagara, Cibitoke)</option>
+                                <option value="Bujumbura Mairie - Muha">Bujumbura Mairie - Muha (Kinindo, Kanyosha,
+                                    Musaga)</option>
+                                <option value="Gitega">Gitega</option>
+                                <option value="Ngozi">Ngozi</option>
+                                <option value="Rumonge">Rumonge</option>
+                                <option value="Muyinga">Muyinga</option>
+                            </select>
+                        </div>
+
+                        <div class="field-block">
+                            <label for="docLandmark">Neighborhood / Landmark <span class="req">*</span></label>
+                            <input type="text" id="docLandmark" name="landmark"
+                                placeholder="e.g., Kamenge near central market..." required>
+                        </div>
+                    </div>
+                </div>
+
+                <fieldset class="field-block radio-group">
+                    <legend>Preferred Consultation Mode <span class="req">*</span></legend>
+                    <label class="radio-option">
+                        <input type="radio" name="visitType" value="In-Person Clinic Visit" checked required>
+                        <span>Visit a Nearby Clinic</span>
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="visitType" value="Phone / WhatsApp Teleconsultation">
+                        <span>Phone / WhatsApp Video Consultation</span>
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="visitType" value="Home Visit by Doctor">
+                        <span>Request a Home Visit</span>
+                    </label>
+                </fieldset>
+
+                <div class="field-block">
+                    <label for="pharmPhone">Phone Number (WhatsApp / Call) <span class="req">*</span></label>
+                    <input type="tel" id="pharmPhone" name="pharmPhone" placeholder="+257 69 000 000" required>
+                </div>
+                </div>
+
+                <div class="field-block">
+                    <label for="medicineName">Medicine Name &amp; Dosage <span class="req">*</span></label>
+                    <input type="text" id="medicineName" name="medicineName"
+                        placeholder="e.g., Amoxicillin 500mg, Coartem, Insulin..." required>
+                </div>
+
+                <div class="location-box">
+                    <h3>📍 Your Location &amp; Landmark</h3>
+                    <div class="form-grid-2">
+                        <div class="field-block">
+                            <label for="pharmProvince">Province / Commune <span class="req">*</span></label>
+                            <select id="pharmProvince" name="pharmProvince" required>
+                                <option value="">-- Select Province / City --</option>
+                                <option value="Bujumbura Mairie - Mukaza">Bujumbura Mairie - Mukaza (Rohero, Nyakabiga,
+                                    Bwiza)</option>
+                                <option value="Bujumbura Mairie - Ntahangwa">Bujumbura Mairie - Ntahangwa (Kamenge,
+                                    Ngagara, Cibitoke)</option>
+                                <option value="Bujumbura Mairie - Muha">Bujumbura Mairie - Muha (Kinindo, Kanyosha,
+                                    Musaga)</option>
+                                <option value="Gitega">Gitega</option>
+                                <option value="Ngozi">Ngozi</option>
+                                <option value="Rumonge">Rumonge</option>
+                                <option value="Muyinga">Muyinga</option>
+                            </select>
+                        </div>
+
+                        <div class="field-block">
+                            <label for="pharmLandmark">Neighborhood / Landmark <span class="req">*</span></label>
+                            <input type="text" id="pharmLandmark" name="pharmLandmark"
+                                placeholder="e.g., Ngagara Q.4 near Stadium..." required>
+                        </div>
+                    </div>
+                </div>
+
+                <fieldset class="field-block radio-group">
+                    <legend>Do you have a Doctor's Prescription?</legend>
+                    <label class="radio-option">
+                        <input type="radio" name="hasPrescription" value="Yes, I have a prescription" checked>
+                        <span>Yes, I have a valid prescription</span>
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="hasPrescription" value="No, Over-the-Counter (OTC) medicine">
+                        <span>No, Over-the-Counter (OTC) medicine</span>
+                    </label>
+                </fieldset>
+
+                <button type="submit" class="btn-primary">Locate Medicine &amp; Generate Ticket &rarr;</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 TeleMed Burundi &bull; Securing Medicine, Saving Time, Protecting Lives.</p>
+    </footer>
+</body>
+
+</html>

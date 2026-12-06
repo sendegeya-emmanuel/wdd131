@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Confirmation | WDD 131</title>
+    <meta name="description" content="Confirmation page for your submitted product review.">
+    <meta name="author" content="Emmanuel Sendegeya">
+
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Product Review Confirmation</h1>
+    </header>
+
+    <main>
+        <section class="confirmation-card">
+            <h2>Thank You for Your Review!</h2>
+            <p>Your product review has been successfully recorded.</p>
+
+            <div class="counter-box">
+                <p>Total Reviews Completed: <strong id="reviewCounter">0</strong></p>
+            </div>
+
+            <a href="form.html" class="back-btn">Submit Another Review</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> &#127802; Emmanuel Sendegeya &#127802;<br>Bujumbura, Burundi</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>
