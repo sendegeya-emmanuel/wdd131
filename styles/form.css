@@ -139,30 +139,10 @@ textarea:focus {
 }
 
 .star-item input[type="radio"] {
-    appearance: none;
-    -webkit-appearance: none;
-    width: 1.5rem;
-    height: 1.5rem;
-    border: 1.5px solid #767676;
-    border-radius: 50%;
-    background-color: var(--white);
+    width: 1.45rem;
+    height: 1.45rem;
+    accent-color: var(--plum-dark);
     cursor: pointer;
-    display: grid;
-    place-content: center;
-}
-
-.star-item input[type="radio"]::before {
-    content: "";
-    width: 0.75rem;
-    height: 0.75rem;
-    border-radius: 50%;
-    transform: scale(0);
-    transition: transform 0.15s ease-in-out;
-    background-color: var(--plum-dark);
-}
-
-.star-item input[type="radio"]:checked::before {
-    transform: scale(1);
 }
 
 .checkbox-label {
@@ -177,30 +157,11 @@ textarea:focus {
 }
 
 .checkbox-label input[type="checkbox"] {
-    appearance: none;
-    -webkit-appearance: none;
-    width: 1.5rem;
-    height: 1.5rem;
-    border: 1.5px solid #767676;
-    border-radius: 3px;
-    background-color: var(--white);
+    width: 1.45rem;
+    height: 1.45rem;
+    accent-color: var(--plum-dark);
     cursor: pointer;
-    display: grid;
-    place-content: center;
     flex-shrink: 0;
-}
-
-.checkbox-label input[type="checkbox"]::before {
-    content: "✓";
-    font-size: 1.1rem;
-    font-weight: 800;
-    color: var(--plum-dark);
-    transform: scale(0);
-    transition: transform 0.12s ease-in-out;
-}
-
-.checkbox-label input[type="checkbox"]:checked::before {
-    transform: scale(1);
 }
 
 .submit-btn {
@@ -262,4 +223,19 @@ footer p {
 #lastModified {
     font-size: 0.9rem;
     margin-top: 0.15rem;
+}
+
+/* Desktop Responsive Media Query */
+@media screen and (min-width: 600px) {
+
+    header,
+    footer,
+    main {
+        max-width: 540px;
+    }
+
+    .review-form,
+    .confirmation-card {
+        padding: 1.75rem 2rem;
+    }
 }
