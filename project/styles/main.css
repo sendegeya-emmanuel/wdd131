@@ -416,3 +416,7 @@ footer a {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+
+.ticket-history-card {
+    margin-top: 1.5rem;
+}
