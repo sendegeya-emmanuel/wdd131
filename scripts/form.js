@@ -1,4 +1,5 @@
 javascript
+// Product Array
 const products = [
     {
         id: "fc-1888",
@@ -27,32 +28,33 @@ const products = [
     }
 ];
 
-document.addEventListener("DOMContentLoaded", () => {
-    const productSelect = document.getElementById("productName");
-    if (productSelect) {
-        products.forEach((product) => {
-            const option = document.createElement("option");
-            option.value = product.id;
-            option.textContent = product.name;
-            productSelect.appendChild(option);
-        });
-    }
+// Populate Product Select Options on form.html
+const productSelect = document.getElementById("productName");
+if (productSelect) {
+    products.forEach((product) => {
+        const option = document.createElement("option");
+        option.value = product.id;
+        option.textContent = product.name;
+        productSelect.appendChild(option);
+    });
+}
 
-    const counterDisplay = document.getElementById("reviewCounter");
-    if (counterDisplay) {
-        let reviewCount = Number(localStorage.getItem("numReviews-ls")) || 0;
-        reviewCount += 1;
-        localStorage.setItem("numReviews-ls", reviewCount);
-        counterDisplay.textContent = reviewCount;
-    }
+// Track and Display Review Counter on review.html
+const counterDisplay = document.getElementById("reviewCounter");
+if (counterDisplay) {
+    let reviewCount = Number(localStorage.getItem("numReviews-ls")) || 0;
+    reviewCount += 1;
+    localStorage.setItem("numReviews-ls", reviewCount);
+    counterDisplay.textContent = reviewCount;
+}
 
-    const yearSpan = document.getElementById("currentyear");
-    if (yearSpan) {
-        yearSpan.textContent = new Date().getFullYear();
-    }
+// Populate Common Footer Year & Last Modified
+const yearSpan = document.getElementById("currentyear");
+if (yearSpan) {
+    yearSpan.textContent = new Date().getFullYear();
+}
 
-    const lastModP = document.getElementById("lastModified");
-    if (lastModP) {
-        lastModP.textContent = `Last Modification: ${document.lastModified}`;
-    }
-});
+const lastModP = document.getElementById("lastModified");
+if (lastModP) {
+    lastModP.textContent = `Last Modification: ${document.lastModified}`;
+}
