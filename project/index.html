@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeleMed Burundi | Emergency Medicine Finder &amp; Hospital System</title>
+    <meta name="description"
+        content="TeleMed Burundi connects patients with licensed doctors, emergency medicines in stock, and nearby hospitals across Bujumbura using local landmarks.">
+    <meta name="author" content="Emmanuel Sendegeya">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/telemed.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+                <img src="images/telemed-logo.webp" alt="TeleMed Burundi Logo" width="48" height="48">
+                <div>
+                    <span class="brand-name">TeleMed Burundi</span>
+                    <span class="brand-sub">Emergency Medicine Finder &amp; Hospital System</span>
+                </div>
+            </a>
+            <nav aria-label="Main Navigation">
+                <a href="index.html" class="active">Home</a>
+                <a href="pharmacy.html">Medicines &amp; Hospitals</a>
+                <a href="appointments.html">Request Care</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <span class="hero-badge">BUJUMBURA &amp; BURUNDI DIGITAL HEALTH</span>
+            <h1>Securing Medicine, Saving Time, Protecting Lives</h1>
+            <p>
+                Locate emergency medications in stock at nearby pharmacies, find hospitals with doctors on duty, and
+                book medical consultations using clear neighborhood landmarks.
+            </p>
+            <div class="hero-actions">
+                <a href="pharmacy.html" class="btn-emergency">Find Emergency Medicine</a>
+                <a href="appointments.html" class="btn-primary">Request a Doctor</a>
+            </div>
+        </section>
+
+        <section class="grid-3">
+            <article class="card">
+                <h2>Emergency Medicines</h2>
+                <p>
+                    Check real-time availability of antimalarials, antibiotics, insulin, and pediatric care across
+                    Rohero, Kinindo, Kamenge, and Nyakabiga pharmacies.
+                </p>
+                <a href="pharmacy.html" class="btn-secondary">Search Pharmacies</a>
+            </article>
+
+            <article class="card">
+                <h2>Nearby Hospitals</h2>
+                <p>
+                    Identify hospitals and community clinics with active emergency triage and specialist physicians on
+                    duty near your neighborhood.
+                </p>
+                <a href="pharmacy.html" class="btn-secondary">View Hospitals</a>
+            </article>
+
+            <article class="card">
+                <h2>Doctor Consultation</h2>
+                <p>
+                    Submit an instant consultation or medicine ticket for clinic visits, WhatsApp/phone triage, or
+                    home care visits.
+                </p>
+                <a href="appointments.html" class="btn-secondary">Create Support Ticket</a>
+            </article>
+        </section>
+
+        <section class="grid-2">
+            <article class="card">
+                <h2>Landmark-Based Clinic Locator</h2>
+                <p>
+                    Because many residential streets in Bujumbura do not rely on house numbers, TeleMed Burundi uses
+                    familiar local landmarks (markets, schools, junctions) so pharmacists and clinicians reach you fast.
+                </p>
+            </article>
+
+            <article class="card">
+                <h2>Public Health &amp; Diagnostics</h2>
+                <p>
+                    Designed with public health standards to protect patient confidentiality, guide safe prescription
+                    verification, and reduce emergency treatment delays.
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> Emmanuel Sendegeya &bull; Bujumbura, Burundi &bull; <a
+                href="references.html">References</a> &bull; <a href="siteplan.html">Site Plan</a></p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>

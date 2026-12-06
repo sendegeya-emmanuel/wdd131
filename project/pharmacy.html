@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicines &amp; Hospitals | TeleMed Burundi</title>
+    <meta name="description"
+        content="Search emergency medicines in stock and locate hospitals with doctors on duty across Mukaza, Muha, and Ntahangwa.">
+    <meta name="author" content="Emmanuel Sendegeya">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/telemed.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+                <img src="images/telemed-logo.webp" alt="TeleMed Burundi Logo" width="48" height="48">
+                <div>
+                    <span class="brand-name">TeleMed Burundi</span>
+                    <span class="brand-sub">Emergency Medicine Finder &amp; Hospital System</span>
+                </div>
+            </a>
+            <nav aria-label="Main Navigation">
+                <a href="index.html">Home</a>
+                <a href="pharmacy.html" class="active">Medicines &amp; Hospitals</a>
+                <a href="appointments.html">Request Care</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <span class="hero-badge">LIVE INVENTORY &amp; HOSPITAL DIRECTORY</span>
+            <h1>Find Emergency Medicines &amp; Hospitals</h1>
+            <p>Filter by medicine name, hospital service, or Bujumbura commune (Mukaza, Muha, Ntahangwa).</p>
+        </section>
+
+        <section class="filter-panel" aria-label="Filter Directory">
+            <div class="field-group">
+                <label for="searchMedicine">Search Medicine, Hospital, or Landmark</label>
+                <input type="text" id="searchMedicine" placeholder="e.g., Coartem, Insulin, Amoxicillin, Rohero...">
+            </div>
+
+            <div class="field-group">
+                <label for="filterDistrict">Filter by Commune</label>
+                <select id="filterDistrict">
+                    <option value="All">All Communes (Bujumbura)</option>
+                    <option value="Mukaza">Mukaza (Rohero, Nyakabiga)</option>
+                    <option value="Muha">Muha (Kinindo, Kanyosha)</option>
+                    <option value="Ntahangwa">Ntahangwa (Kamenge, Ngagara)</option>
+                </select>
+            </div>
+        </section>
+
+        <section id="directoryGrid" class="grid-3" aria-live="polite"></section>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> Emmanuel Sendegeya &bull; Bujumbura, Burundi &bull; <a
+                href="references.html">References</a> &bull; <a href="siteplan.html">Site Plan</a></p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>
