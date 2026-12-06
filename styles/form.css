@@ -3,9 +3,11 @@
     --plum-hover: #470a42;
     --card-bg: #d7cfd7;
     --input-bg: #ffffff;
+    --input-border: #b5aeb5;
     --btn-bg: #eeeeee;
     --btn-border: #8e8e8e;
     --optional-blue: #1e3a8a;
+    --required-red: #9b1c1c;
     --text-black: #111111;
     --white: #ffffff;
 }
@@ -78,7 +80,7 @@ legend {
 }
 
 .required {
-    color: #9b1c1c;
+    color: var(--required-red);
 }
 
 .optional {
@@ -102,7 +104,7 @@ input[type="text"],
 textarea {
     width: 100%;
     padding: 0.7rem 0.75rem;
-    border: 1px solid #b5aeb5;
+    border: 1px solid var(--input-border);
     border-radius: 3px;
     font-family: 'Open Sans', sans-serif;
     font-size: 0.98rem;
@@ -141,7 +143,6 @@ textarea:focus {
 .star-item input[type="radio"] {
     width: 1.45rem;
     height: 1.45rem;
-    accent-color: var(--plum-dark);
     cursor: pointer;
 }
 
@@ -159,7 +160,6 @@ textarea:focus {
 .checkbox-label input[type="checkbox"] {
     width: 1.45rem;
     height: 1.45rem;
-    accent-color: var(--plum-dark);
     cursor: pointer;
     flex-shrink: 0;
 }
@@ -225,7 +225,6 @@ footer p {
     margin-top: 0.15rem;
 }
 
-/* Desktop Responsive Media Query */
 @media screen and (min-width: 600px) {
 
     header,
