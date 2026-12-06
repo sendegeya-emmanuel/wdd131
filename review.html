@@ -9,6 +9,7 @@
     <meta name="author" content="Emmanuel Sendegeya">
 
     <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer></script>
 </head>
 
 <body>
@@ -33,16 +34,6 @@
         <p>&copy;<span id="currentyear"></span> &#127802; Emmanuel Sendegeya &#127802;<br>Bujumbura, Burundi</p>
         <p id="lastModified"></p>
     </footer>
-
-    <script>
-        let reviewCount = Number(localStorage.getItem("numReviews-ls")) || 0;
-        reviewCount += 1;
-        localStorage.setItem("numReviews-ls", reviewCount);
-        document.getElementById("reviewCounter").textContent = reviewCount;
-
-        document.getElementById("currentyear").textContent = new Date().getFullYear();
-        document.getElementById("lastModified").textContent = "Last Modification: " + document.lastModified;
-    </script>
 </body>
 
 </html>
